@@ -1,0 +1,39 @@
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS Specific
+.AppleDouble
+.AppleDB
+.Spotlight-V100
+
+# Node (if you add npm later)
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Audio files (optional - uncomment to exclude from repo)
+# *.mp3
+# *.wav
+# *.flac
+# *.m4a
+
+# OS temp files
+$RECYCLE.BIN/
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
+logs/
